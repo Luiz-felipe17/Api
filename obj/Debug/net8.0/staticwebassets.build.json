@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "vESrSut69bb3K5m90vYKaFihIDH2ECReWj29DQmP7T0=",
+  "Source": "nova api",
+  "BasePath": "_content/nova api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
